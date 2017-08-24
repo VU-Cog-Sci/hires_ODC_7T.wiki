@@ -8,6 +8,9 @@ Gilles is currently implementing two candidate core pipelines:
 
 1) A self-implemented workflow that uses FSL's topup, based on Tomas's [work](https://github.com/spinoza-centre/spynoza/tree/master/spynoza/unwarping/topup). See https://github.com/VU-Cog-Sci/hires_ODC_7T/tree/master/src/workflows/topup
 
+Old version of fmriprep did something similar:
+https://github.com/chrisfilo/fmriprep/blob/295672888f468577aeeaf1924c0fc7cf42fbada3/fmriprep/workflows/fieldmap/unwarp.py#L221
+
 2) The workflow baed on AFNI 3dQWARP used in [fmriprep](https://github.com/poldracklab/fmriprep/blob/422bfd5c2010619cd278e9b6deca8a18fd4e484a/fmriprep/workflows/fieldmap/unwarp.py#L218)
 
 Some issues that we want to study:
