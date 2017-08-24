@@ -1,0 +1,11 @@
+# Topup
+
+A big, but crucial challenge for laminar fMRI is the registration to an anatomical space. For that we have to do field map correction. We will use acquisitions with an inverted phase-encoding as compared to the actual BOLD images ("topup", "pepolar", or "blip-up/blip-down").
+
+## Possible pipelines
+
+Gilles is currently implementing two candidate core pipelines:
+
+1) A self-implemented workflow that uses FSL's topup, based on Tomas's [work](https://github.com/spinoza-centre/spynoza/tree/master/spynoza/unwarping/topup). See https://github.com/VU-Cog-Sci/hires_ODC_7T/tree/master/src/workflows/topup
+
+2) The workflow baed on AFNI 3dQWARP used in [fmriprep](https://github.com/poldracklab/fmriprep/blob/422bfd5c2010619cd278e9b6deca8a18fd4e484a/fmriprep/workflows/fieldmap/unwarp.py#L218)
