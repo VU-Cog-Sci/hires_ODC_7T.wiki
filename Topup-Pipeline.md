@@ -9,3 +9,9 @@ Gilles is currently implementing two candidate core pipelines:
 1) A self-implemented workflow that uses FSL's topup, based on Tomas's [work](https://github.com/spinoza-centre/spynoza/tree/master/spynoza/unwarping/topup). See https://github.com/VU-Cog-Sci/hires_ODC_7T/tree/master/src/workflows/topup
 
 2) The workflow baed on AFNI 3dQWARP used in [fmriprep](https://github.com/poldracklab/fmriprep/blob/422bfd5c2010619cd278e9b6deca8a18fd4e484a/fmriprep/workflows/fieldmap/unwarp.py#L218)
+
+Some issues that we want to study:
+
+a) Influence of removing the skull (3dAutomask)
+b) Influence of removing "Noise slices" deeper in the brain with lots of SENSE artefacts
+c) When to do motion correction
